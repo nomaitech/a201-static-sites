@@ -69,7 +69,7 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset
 <p class="soon">Coming soon to Google Play</p>
 <p class="small">Free for Android 8 and up. Plays offline, with no ads, purchases or sign-in.</p>
 </div>
-<video src="play.mp4" poster="poster.jpg" width="720" height="1600" muted loop playsinline controls preload="metadata" aria-label="Gameplay: mochi drop onto a growing tower, start a Sugar Rush, then a perk choice appears"></video>
+<video poster="poster.jpg" width="720" height="1600" muted loop playsinline controls aria-label="Gameplay: mochi drop onto a growing tower, start a Sugar Rush, then a perk choice appears"></video>
 </div>
 <section class="wrap">
 <h2>Pick a perk every eight layers</h2>
@@ -100,7 +100,12 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset
 </main>
 <footer class="wrap"><a href="https://mochi-stack.ai201.site/">Privacy policy</a><a href="mailto:mochi@nomaitech.com">mochi@nomaitech.com</a></footer>
 <script>
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('video').play().catch(()=>{});
+// The host has no byte-range support, which Safari needs to stream video, so load the clip whole.
+const video=document.querySelector('video');
+fetch('play.mp4').then(r=>r.ok?r.blob():Promise.reject()).then(b=>{
+  video.src=URL.createObjectURL(b);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return video.play();
+}).catch(()=>{});
 </script>
 </body>
 </html>
