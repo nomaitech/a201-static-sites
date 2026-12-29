@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochi Stack</title>
+<meta name="description" content="Tap to stack tiny mochi, chain perfect drops and climb into the night sky. A free, offline game for Android, coming soon to Google Play.">
+<meta name="theme-color" content="#ae93e0">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://play-mochi.ai201.site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mochi Stack">
+<meta property="og:description" content="Stack tiny mochi into the night sky. Coming soon to Google Play.">
+<meta property="og:url" content="https://play-mochi.ai201.site/">
+<meta property="og:image" content="https://play-mochi.ai201.site/hero.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Three smiling mochi stacked beside the Mochi Stack logo at sunset">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Jersey;src:url(jersey.ttf);font-display:swap}
+:root{--ink:#3f1d45;--cream:#fff4da;--gold:#ffc845;--pink:#ff9caf}
+*{box-sizing:border-box}
+body{margin:0;color:var(--cream);font:1.125rem/1.6 system-ui,sans-serif;background:linear-gradient(#c98795,#80548f 32%,#4a4390 62%,#1d1a45) #1d1a45}
+img,video{display:block;max-width:100%}
+h1,h2,h3,.soon{font-family:Jersey,system-ui,sans-serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+p{margin:0}
+.hero img{width:100%;height:auto;max-height:76vh;object-fit:cover;object-position:50% 62%;image-rendering:pixelated}
+.wrap{width:min(100% - 2.5rem,66rem);margin-inline:auto}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:clamp(2rem,6vw,6rem);align-items:center;background:var(--ink);padding:clamp(1.5rem,5vw,4rem);margin-top:clamp(-5rem,-6vw,-1.5rem);position:relative}
+h1{font-size:clamp(2.8rem,6.5vw,4.75rem)}
+.intro p{margin-top:1.25rem;max-width:34ch}
+.soon{display:inline-block;margin-top:2rem;background:var(--gold);color:var(--ink);font-size:1.75rem;padding:.7rem 1.2rem .75rem;box-shadow:0 6px 0 #d9813f}
+.intro .small{font-size:1rem;margin-top:1.4rem;color:#e9cfe0}
+video{width:100%;height:auto;aspect-ratio:9/20;background:#a884cf}
+section{margin-top:clamp(4rem,10vw,7.5rem)}
+h2{font-size:clamp(2.3rem,5vw,3.4rem)}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:2rem 0 0;padding:0;list-style:none}
+.perks li{color:var(--ink);background:var(--c);padding:1.1rem 1.25rem 1.2rem;box-shadow:0 6px 0 var(--ink)}
+h3{font-size:1.8rem;margin-bottom:.35rem}
+.sub{margin-top:.9rem;max-width:52ch}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:2rem}
+.shots img{width:100%;height:auto}
+.end{padding-bottom:4rem;display:flex;gap:1.75rem;align-items:center}
+.end>img{width:112px;height:112px;image-rendering:pixelated}
+footer{border-top:2px solid #6a62ad;padding:1.5rem 0 2.5rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-size:1rem}
+a{color:var(--gold);text-underline-offset:4px}
+a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@media(max-width:760px){
+ .hero{background:#B495E1;padding-top:1.5rem}
+ .hero img{max-height:none}
+ .intro{grid-template-columns:1fr;margin-top:0;width:100%;padding:2.25rem 1.25rem 2.75rem}
+ video{max-width:17rem;margin-inline:auto}
+ .perks,.shots{grid-template-columns:1fr 1fr;gap:1rem}
+ .perks li{padding:.9rem 1rem 1rem;font-size:1rem;line-height:1.4}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<picture><source media="(max-width:760px)" srcset="hero-tall.png" width="1080" height="1110"><img src="hero.png" width="1024" height="500" alt="Mochi Stack: three smiling mochi piled on a tray beside a lake at sunset"></picture>
+</header>
+<main>
+<div class="wrap intro">
+<div>
+<h1>Stack tiny mochi into the night sky</h1>
+<p>A mochi glides across the screen. Tap to drop it on the gold mark. Land off center and the next one gets narrower.</p>
+<!-- After approval, replace with: <a class="soon" href="https://play.google.com/store/apps/details?id=com.nomaitech.mochi">Get it on Google Play</a> -->
+<p class="soon">Coming soon to Google Play</p>
+<p class="small">Free for Android 8 and up. Plays offline, with no ads, purchases or sign-in.</p>
+</div>
+<video src="play.mp4" poster="poster.jpg" width="720" height="1600" muted loop playsinline controls preload="metadata" aria-label="Gameplay: mochi drop onto a growing tower, start a Sugar Rush, then a perk choice appears"></video>
+</div>
+<section class="wrap">
+<h2>Pick a perk every eight layers</h2>
+<p class="sub">You’ll be offered three of these six. Choose for the tower you have, or the score you want.</p>
+<ul class="perks">
+<li style="--c:#a5e9ef"><h3>Chill out</h3>Slows the next 8 drops.</li>
+<li style="--c:#ffc845"><h3>Sugar rush</h3>Lands 3 perfect drops for you.</li>
+<li style="--c:#ffa3a3"><h3>Double dare</h3>Doubles points for 8 drops, on a mochi 25% narrower.</li>
+<li style="--c:#bfe983"><h3>Sticky rice</h3>Widens the perfect zone.</li>
+<li style="--c:#c9b0ff"><h3>Safety net</h3>Catches one missed drop.</li>
+<li style="--c:#fff4da"><h3>Big bite</h3>Makes your mochi wider.</li>
+</ul>
+</section>
+<section class="wrap">
+<h2>Sunset at the bottom, stars at the top</h2>
+<p class="sub">Unlock Kitty, Bunny and Royal styles on the way up. Or play the Daily Stack, where the sequence stays the same all day while you chase your best score.</p>
+<div class="shots">
+<img loading="lazy" src="01-rush.png" width="1080" height="1920" alt="Layer 4 at sunset, with Sugar Rush active">
+<img loading="lazy" src="03-perks.png" width="1080" height="1920" alt="The perk menu at layer 8">
+<img loading="lazy" src="04-climb.png" width="1080" height="1920" alt="Layer 13, with the lake dropping out of view">
+<img loading="lazy" src="06-moon.png" width="1080" height="1920" alt="Layer 37, beside the moon">
+</div>
+</section>
+<section class="wrap end">
+<img src="icon.png" width="512" height="512" alt="">
+<div><h2>How high can you stack?</h2><p class="sub">Mochi Stack is with Google for review. This page will link to the store when it’s out.</p></div>
+</section>
+</main>
+<footer class="wrap"><a href="https://mochi-stack.ai201.site/">Privacy policy</a><a href="mailto:mochi@nomaitech.com">mochi@nomaitech.com</a></footer>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('video').play().catch(()=>{});
+</script>
+</body>
+</html>
